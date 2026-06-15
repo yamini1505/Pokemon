@@ -1,0 +1,84 @@
+body{
+    background:#ececec;
+    font-family:Arial,sans-serif;
+}
+
+h1{
+    color:#1e88e5;
+    margin-left:50px;
+}
+
+.browser{
+    width:900px;
+    margin:auto;
+    border:2px solid gray;
+    border-radius:5px;
+    background:white;
+}
+
+.topbar{
+    background:#ddd;
+    padding:10px;
+    text-align:center;
+    font-weight:bold;
+    border-bottom:2px solid gray;
+}
+
+.arena{
+    height:450px;
+    position:relative;
+}
+
+.pokemon1{
+    position:absolute;
+    top:30px;
+    left:40px;
+}
+
+.pokemon2{
+    position:absolute;
+    bottom:30px;
+    right:40px;
+}
+
+.info{
+    border:2px solid gray;
+    padding:15px;
+    width:300px;
+    border-radius:8px;
+    background:white;
+}
+
+.info span{
+    background:#c8f7c5;
+    padding:5px 10px;
+    border-radius:15px;
+}
+
+img{
+    width:180px;
+    height:180px;
+}
+
+.bottom{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px;
+}
+
+.log{
+    width:70%;
+}
+
+#battleLog{
+    border:2px solid gray;
+    min-height:80px;
+    padding:10px;
+}
+
+button{
+    padding:10px 20px;
+    font-size:18px;
+    cursor:pointer;
+}

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Pokemon Battle</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Battle Arena</h1>
+
+    <div class="browser">
+
+        <div class="topbar">
+            Pokemon Battle Simulator
+        </div>
+
+        <div class="arena">
+
+            <div class="pokemon1">
+                <div class="info">
+                    <h2 id="name1">Pokemon 1</h2>
+                    <span id="power1">Power : 0</span>
+                </div>
+                <img id="img1">
+            </div>
+
+            <div class="pokemon2">
+                <img id="img2">
+
+                <div class="info">
+                    <h2 id="name2">Pokemon 2</h2>
+                    <span id="power2">Power : 0</span>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="bottom">
+
+            <div class="log">
+                <h3>Battle Log</h3>
+                <p id="battleLog">
+                    Click Start Battle
+                </p>
+            </div>
+
+            <button onclick="startBattle()">
+                Start Battle!
+            </button>
+
+        </div>
+
+    </div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
